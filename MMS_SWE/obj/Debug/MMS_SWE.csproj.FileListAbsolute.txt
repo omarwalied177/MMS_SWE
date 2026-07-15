@@ -1,0 +1,13 @@
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\bin\Debug\MMS_SWE.exe.config
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\bin\Debug\MMS_SWE.exe
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\bin\Debug\MMS_SWE.pdb
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\obj\Debug\MMS_SWE.csproj.AssemblyReference.cache
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\obj\Debug\MMS_SWE.MainForm.resources
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\obj\Debug\MMS_SWE.Properties.Resources.resources
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\obj\Debug\MMS_SWE.csproj.GenerateResource.cache
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\obj\Debug\MMS_SWE.csproj.CoreCompileInputs.cache
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\obj\Debug\MMS_SWE.exe
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\obj\Debug\MMS_SWE.pdb
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\bin\Debug\Oracle.DataAccess.dll
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\obj\Debug\MMS_SWE.Form1.resources
+C:\Users\dell\Downloads\SWE\MMS_SWE\MMS_SWE\obj\Debug\MMS_SWE.csproj.Up2Date

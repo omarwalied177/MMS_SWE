@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\omarw\\OneDrive - Faculty of Computer and Information Sciences (Ain Shams University)\\Desktop\\MMS_SWE1\\MMS_SWE1\\MMS_SWE1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{581A26B2-3017-4602-84B8-E184D798659A}|MMS_SWE1\\MMS_SWE1.csproj|c:\\users\\omarw\\onedrive - faculty of computer and information sciences (ain shams university)\\desktop\\mms_swe1\\mms_swe1\\mms_swe1\\mms_swe1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581A26B2-3017-4602-84B8-E184D798659A}|MMS_SWE1\\MMS_SWE1.csproj|solutionrelative:mms_swe1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\omarw\\OneDrive - Faculty of Computer and Information Sciences (Ain Shams University)\\Desktop\\MMS_SWE1\\MMS_SWE1\\MMS_SWE1\\MMS_SWE1\\Program.cs",
+              "RelativeDocumentMoniker": "MMS_SWE1\\Program.cs",
+              "ToolTip": "C:\\Users\\omarw\\OneDrive - Faculty of Computer and Information Sciences (Ain Shams University)\\Desktop\\MMS_SWE1\\MMS_SWE1\\MMS_SWE1\\MMS_SWE1\\Program.cs",
+              "RelativeToolTip": "MMS_SWE1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T19:20:41.159Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
