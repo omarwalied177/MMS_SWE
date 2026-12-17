@@ -1,0 +1,18 @@
+# Visual Studio build output and local state
+bin/
+obj/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+CopilotIndices/
+FileContentIndex/
+
+# NuGet
+packages/
+*.nupkg
+
+# Local secrets: the connection string belongs in MMS_ORACLE_CONNECTION, not here
+App.config.local
+*.secrets.config

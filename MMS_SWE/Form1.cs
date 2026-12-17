@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -13,7 +13,22 @@ namespace MMS_SWE
 {
     public partial class Form1 : Form
     {
-        string ordb = "Data Source=orcl;User Id=hr;Password=hr;";
+        // The connection string comes from the environment so no credentials sit in
+        // the source. Set MMS_ORACLE_CONNECTION before starting the app, for example
+        //   Data Source=orcl;User Id=mms;Password=<your password>;
+        string ordb
+        {
+            get
+            {
+                string value = Environment.GetEnvironmentVariable("MMS_ORACLE_CONNECTION");
+                if (string.IsNullOrWhiteSpace(value))
+                {
+                    throw new InvalidOperationException(
+                        "Set the MMS_ORACLE_CONNECTION environment variable to your Oracle connection string before using this form.");
+                }
+                return value;
+            }
+        }
         OracleConnection conn;
         public Form1()
         {
@@ -22,8 +37,15 @@ namespace MMS_SWE
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            conn = new OracleConnection(ordb);
-            conn.Open();
+            try
+            {
+                conn = new OracleConnection(ordb);
+                conn.Open();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Cannot connect to Oracle");
+            }
         }
 
         private void button2_Click(object sender, EventArgs e)
