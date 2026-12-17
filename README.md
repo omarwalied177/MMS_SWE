@@ -76,7 +76,10 @@ project.
   hashes. Nothing in the app hashes or checks a password yet.
 - The two projects duplicate their connection handling and some queries.
 - No automated tests; verification is manual through the forms.
-- Build output (`bin/`, `obj/`) and Visual Studio state (`.vs/`) from earlier
-  commits are still in the repository. `.gitignore` now keeps new ones out.
+- The `Oracle.DataAccess` and Crystal Reports DLLs that `MMS_SWE1/bin` used to
+  carry are no longer in the repository: install ODP.NET and the Crystal Reports
+  runtime on the machine instead. The project files reference ODP.NET by an
+  absolute path from the machine it was written on, so that reference needs
+  pointing at your own installation before it builds.
 - The stored procedures were written to match the parameters the forms pass; they
   have not been run against a live Oracle instance in this environment.
