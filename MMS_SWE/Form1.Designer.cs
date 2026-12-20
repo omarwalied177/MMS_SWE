@@ -134,7 +134,6 @@
             this.Status.Size = new System.Drawing.Size(14, 16);
             this.Status.TabIndex = 8;
             this.Status.Text = "v";
-            this.Status.Click += new System.EventHandler(this.label7_Click);
             // 
             // label8
             // 

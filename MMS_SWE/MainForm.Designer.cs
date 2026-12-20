@@ -115,7 +115,6 @@
             this.label4.Size = new System.Drawing.Size(103, 23);
             this.label4.TabIndex = 2;
             this.label4.Text = "Subsriptions";
-            this.label4.Click += new System.EventHandler(this.label4_Click);
             // 
             // panel5
             // 
@@ -135,7 +134,6 @@
             this.label3.Size = new System.Drawing.Size(123, 23);
             this.label3.TabIndex = 1;
             this.label3.Text = "Active Readers";
-            this.label3.Click += new System.EventHandler(this.label3_Click);
             // 
             // panel2
             // 
@@ -271,7 +269,6 @@
             this.panel3.Name = "panel3";
             this.panel3.Size = new System.Drawing.Size(1744, 812);
             this.panel3.TabIndex = 2;
-            this.panel3.Paint += new System.Windows.Forms.PaintEventHandler(this.panel3_Paint);
             // 
             // MainForm
             // 
